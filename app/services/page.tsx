@@ -1,3 +1,3 @@
-export default services(){
+export default function services(){
     
 }
